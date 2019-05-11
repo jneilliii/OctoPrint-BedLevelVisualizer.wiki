@@ -1,7 +1,7 @@
-### Marlin 1.1.9 With Auto Temp Reporting enabled
+### Marlin 1.1.9 With AUTO_REPORT_TEMPERATURES enabled and UBL
 ```
-M155 S30
-@BEDLEVELVISUALIZER
-G29 T
-M155 S3
+M155 S30 ; set temperature reporting delay, use a value longer than the time it takes for your leveling command to complete.
+@BEDLEVELVISUALIZER ; instruct plugin to start recording responses from printer.
+G29 T ; report the bed leveling mesh points.
+M155 S3 ; set the temperature reporting delay back to a shorter time span.
 ```
