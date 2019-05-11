@@ -13,7 +13,7 @@ G80			; run mesh bed leveling routine
 G81			; report mesh bed leveling status
 ```
 
-### Klippe
+### Klipper
 ```
 @BEDLEVELVISUALIZER
 BED_MESH_OUTPUT
