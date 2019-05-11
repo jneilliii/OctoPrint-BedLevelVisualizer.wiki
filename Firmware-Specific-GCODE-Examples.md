@@ -8,13 +8,13 @@ M155 S3			; set the temperature reporting delay back to a shorter time span.
 
 ### Prusa Firmware
 ```
-G80			; run mesh bed leveling routine
+G80			; run mesh bed leveling routine.
 @BEDLEVELVISUALIZER	; instruct plugin to start recording responses from printer.
-G81			; report mesh bed leveling status
+G81			; report mesh bed leveling status.
 ```
 
 ### Klipper
 ```
-@BEDLEVELVISUALIZER
-BED_MESH_OUTPUT
+@BEDLEVELVISUALIZER	; instruct plugin to start recording responses from printer.
+BED_MESH_OUTPUT		; report the bed leveling mesh points.
 ```
