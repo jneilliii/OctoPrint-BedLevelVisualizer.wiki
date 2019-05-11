@@ -5,3 +5,10 @@ M155 S30		; set temperature reporting delay, use a value longer than the time it
 G29 T			; report the bed leveling mesh points.
 M155 S3			; set the temperature reporting delay back to a shorter time span.
 ```
+
+### Prusa Firmware
+```
+G80			; run mesh bed leveling routine
+@BEDLEVELVISUALIZER	; instruct plugin to start recording responses from printer.
+G81			; report mesh bed leveling status
+```
